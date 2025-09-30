@@ -26,8 +26,4 @@ Add items, mark them as packed, sort your list, and keep track of your packing p
 - Node.js (v14+ recommended)
 - npm or yarn
 
-### Installation
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/far-away-packing-list.git
